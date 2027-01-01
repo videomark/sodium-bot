@@ -1,4 +1,4 @@
-FROM node:22-bookworm
+FROM node:26-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be
 
 # Setup Desktop.
 ARG TZ=Asia/Tokyo
